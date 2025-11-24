@@ -1,16 +1,10 @@
 # VIBE HACKING AGENT
 
-Zero-install, GitHub-powered offensive security platform.
+Zero-install • GitHub-powered • Offensive Security Platform
 
-### Features
-- No `pip install` required
-- Clones & runs real tools from GitHub on-demand
-- Beautiful cyber-themed web UI
-- Works on Linux · macOS · Windows (WSL) · Docker
+## Instant Run (Docker – truly zero setup)
 
-### Run in 5 seconds
 ```bash
-git clone https://github.com/yourname/vibe-hacking-agent.git
+git clone https://github.com/syedparveez0001-gif/vibe-hacking-agent.git
 cd vibe-hacking-agent
-python run.py
-# Open http://localhost:8000
+docker compose up --build

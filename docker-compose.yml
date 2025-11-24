@@ -1,0 +1,12 @@
+version: '3.9'
+services:
+  vibe:
+    build: .
+    container_name: vibe-hacking-agent
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    privileged: true
+    stdin_open: true
+    tty: true
