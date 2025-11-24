@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VIBE HACKING AGENT</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="matrix"></div>
+    <div class="container">
+        <h1 class="glitch" data-text="VIBE">VIBE</h1>
+        <p>Zero-Install Offensive Security Platform</p>
+        <form action="/scan" method="post">
+            <input type="text" name="target" placeholder="target.com or 192.168.1.1" required>
+            <button type="submit">INITIATE</button>
+        </form>
+        {% if reports %}
+        <h2>Recent Reports</h2>
+        {% for r in reports %}
+        <a href="/reports/{{ r.name }}" target="_blank">{{ r.name }}</a><br>
+        {% endfor %}
+        {% endif %}
+    </div>
+</body>
+</html>
